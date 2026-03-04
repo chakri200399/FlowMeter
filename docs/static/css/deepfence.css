@@ -76,7 +76,7 @@ pre code {
 .sidebar-title {
   font-size: 1rem !important;
   padding: var(--ifm-menu-link-padding-vertical) var(--ifm-menu-link-padding-horizontal);
-  border-bottom: 1px solid var(--ifm-color-primary-darkest);
+  border-bottom: 2px solid var(--ifm-color-primary-darkest);
 }
 
 
