@@ -52,9 +52,9 @@ pre code {
 
 .nav-dropdown-title {
   font-size: 0.9rem !important;
-  border-bottom: 1px solid var(--ifm-color-button);
-  padding-top: 8px;
-  padding-left: 8px;
+  border-bottom: 2px solid var(--ifm-color-button);
+  padding-top: 7.5px;
+  padding-left: 7.5px;
 }
 
 
